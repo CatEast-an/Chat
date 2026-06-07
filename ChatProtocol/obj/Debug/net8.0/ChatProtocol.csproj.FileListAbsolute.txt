@@ -1,0 +1,11 @@
+D:\CODE\C#\Chat\ChatProtocol\bin\Debug\net8.0\ChatProtocol.deps.json
+D:\CODE\C#\Chat\ChatProtocol\bin\Debug\net8.0\ChatProtocol.dll
+D:\CODE\C#\Chat\ChatProtocol\bin\Debug\net8.0\ChatProtocol.pdb
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.GeneratedMSBuildEditorConfig.editorconfig
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.AssemblyInfoInputs.cache
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.AssemblyInfo.cs
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.csproj.CoreCompileInputs.cache
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.dll
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\refint\ChatProtocol.dll
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ChatProtocol.pdb
+D:\CODE\C#\Chat\ChatProtocol\obj\Debug\net8.0\ref\ChatProtocol.dll
